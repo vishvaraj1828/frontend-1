@@ -1,0 +1,150 @@
+/* ===== Theme ===== */
+:root {
+  --primary-color: #3b82f6;
+  --secondary-color: #1e40af;
+  --bg-gradient: linear-gradient(135deg, #eef2ff, #e0f2fe);
+  --white: #ffffff;
+  --text-color: #1e293b;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  --border-radius: 12px;
+  --transition: 0.25s ease;
+}
+
+/* ===== Global Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", "Poppins", sans-serif;
+}
+
+/* ===== Center Page ===== */
+body {
+  background: var(--bg-gradient);
+  color: var(--text-color);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== Auth Layout ===== */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+.auth-box {
+  background: var(--white);
+  padding: 2.5rem 2rem;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  width: 100%;
+  max-width: 420px;
+  animation: fadeIn 0.6s ease;
+}
+
+/* ===== Title ===== */
+.auth-box h1 {
+  text-align: center;
+  font-size: 1.8rem;
+  color: var(--primary-color);
+  margin-bottom: 1.8rem;
+  font-weight: 700;
+}
+
+/* ===== Form ===== */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+/* ===== Labels ===== */
+label {
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: #334155;
+}
+
+/* ===== Inputs ===== */
+input,
+select {
+  padding: 0.8rem;
+  border: 1px solid #cbd5e1;
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+  transition: var(--transition);
+  width: 100%;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+/* ===== Button ===== */
+button {
+  margin-top: 1rem;
+  padding: 0.9rem;
+  background: var(--primary-color);
+  color: var(--white);
+  border: none;
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: var(--shadow);
+}
+
+button:hover {
+  background: var(--secondary-color);
+  transform: translateY(-2px);
+}
+
+/* ===== Bottom Text ===== */
+.auth-box p {
+  text-align: center;
+  margin-top: 1.3rem;
+  color: #475569;
+  font-size: 0.95rem;
+}
+
+.auth-box a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.auth-box a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Animation ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+  .auth-box {
+    padding: 2rem 1.2rem;
+  }
+
+  .auth-box h1 {
+    font-size: 1.5rem;
+  }
+}
